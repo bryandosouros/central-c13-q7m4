@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-06T21:57:05.178Z",
+  "generatedAt": "2026-12-07T03:30:29.708Z",
   "refreshPolicy": {
     "habbo": "2 horas",
     "system": "6 horas",
@@ -64,19 +64,19 @@
   ],
   "requestMetrics": {
     "habboRequests": 9,
-    "systemRequests": 100,
-    "systemProfileRequests": 99,
+    "systemRequests": 2,
+    "systemProfileRequests": 1,
     "systemCardRequests": 1,
-    "systemCacheHits": 0,
+    "systemCacheHits": 99,
     "systemFailures": 1
   },
   "totals": {
-    "electors": 99,
+    "electors": 100,
     "complete": 0,
-    "pending": 79,
-    "unknown": 99,
+    "pending": 80,
+    "unknown": 100,
     "multipleParties": 2,
-    "favor": 71,
+    "favor": 72,
     "opposition": 29
   },
   "rows": [
@@ -165,7 +165,7 @@
     {
       "uniqueId": "hhbr-1737911ba1295d0e99182f61405c680b",
       "name": ":Goldboy.",
-      "online": false,
+      "online": true,
       "parties": [
         {
           "code": "NOVO",
@@ -1600,7 +1600,7 @@
     {
       "uniqueId": "hhbr-951e085bbca7223385522f6fc96b5ef6",
       "name": "Wolfies",
-      "online": true,
+      "online": false,
       "parties": [
         {
           "code": "PCO",
@@ -1723,7 +1723,7 @@
     {
       "uniqueId": "hhbr-823b4ab658f4b231d0c0083bec6a7d0b",
       "name": ":.RICAM.:",
-      "online": false,
+      "online": true,
       "parties": [
         {
           "code": "PL",
@@ -1763,7 +1763,7 @@
     {
       "uniqueId": "hhbr-0b86651f07a822a6bc8777eec4923b2c",
       "name": "!:MC.Jonathan:!",
-      "online": true,
+      "online": false,
       "parties": [
         {
           "code": "UB",
@@ -2401,6 +2401,45 @@
       }
     },
     {
+      "uniqueId": "hhbr-9876ac1e95385129cbe926c66e7dbe20",
+      "name": "=p..Lucas..q=",
+      "online": false,
+      "parties": [
+        {
+          "code": "NOVO",
+          "label": "Partido Novo",
+          "side": "favor",
+          "groupId": "g-hhbr-eba32719e453f0a1edf62873024720f2"
+        }
+      ],
+      "habbo": {
+        "deputy": true,
+        "voterTitle": true
+      },
+      "system": {
+        "status": "ok",
+        "partyCodes": [],
+        "party": false,
+        "voterTitle": null,
+        "voterTitleStatus": "error",
+        "checkedAt": "2026-12-07T03:30:27.656Z"
+      },
+      "audit": {
+        "passed": 3,
+        "total": 5,
+        "failed": [
+          "systemParty"
+        ],
+        "unknown": [
+          "systemVoterTitle"
+        ],
+        "complete": false,
+        "hasPending": true,
+        "hasUnknown": true,
+        "multipleParties": false
+      }
+    },
+    {
       "uniqueId": "hhbr-bfcb1c0387c6ef95c015c0374047d5cd",
       "name": "000carlos",
       "online": false,
@@ -2803,7 +2842,7 @@
     {
       "uniqueId": "hhbr-d4278e43b36b63fc8a51acfb126050cd",
       "name": "erickje",
-      "online": true,
+      "online": false,
       "parties": [
         {
           "code": "NOVO",
@@ -3006,7 +3045,7 @@
     {
       "uniqueId": "hhbr-631f10a2bfe617e10dc12b10ef5b397e",
       "name": "Johnherick",
-      "online": true,
+      "online": false,
       "parties": [
         {
           "code": "NOVO",
@@ -3088,7 +3127,7 @@
     {
       "uniqueId": "hhbr-739ecb0ae21823b965f40e61b961f7ce",
       "name": "mt.slash",
-      "online": false,
+      "online": true,
       "parties": [
         {
           "code": "NOVO",
@@ -3211,7 +3250,7 @@
     {
       "uniqueId": "hhbr-dde1fecaa88c3a099c702a1db739ae48",
       "name": "Vida",
-      "online": true,
+      "online": false,
       "parties": [
         {
           "code": "NOVO",
@@ -3381,7 +3420,7 @@
     {
       "uniqueId": "hhbr-6be07d4be8508ca9f3bd6e7400aaf206",
       "name": "_GoldenCross_",
-      "online": true,
+      "online": false,
       "parties": [
         {
           "code": "PT",
@@ -3537,7 +3576,7 @@
     {
       "uniqueId": "hhbr-61c16ce9d6728b0d421f76a8bd7dfb10",
       "name": "!Kings",
-      "online": true,
+      "online": false,
       "parties": [
         {
           "code": "PDT",
