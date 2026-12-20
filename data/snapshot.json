@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-19T21:23:28.202Z",
+  "generatedAt": "2026-12-20T00:58:58.974Z",
   "refreshPolicy": {
     "habbo": "2 horas",
     "system": "6 horas",
@@ -64,10 +64,10 @@
   ],
   "requestMetrics": {
     "habboRequests": 9,
-    "systemRequests": 98,
-    "systemProfileRequests": 97,
+    "systemRequests": 1,
+    "systemProfileRequests": 0,
     "systemCardRequests": 1,
-    "systemCacheHits": 0,
+    "systemCacheHits": 97,
     "systemFailures": 1
   },
   "totals": {
@@ -1559,7 +1559,7 @@
     {
       "uniqueId": "hhbr-951e085bbca7223385522f6fc96b5ef6",
       "name": "Wolfies",
-      "online": true,
+      "online": false,
       "parties": [
         {
           "code": "PCO",
@@ -1920,7 +1920,7 @@
     {
       "uniqueId": "hhbr-1dfebd79356227f3dee963fbd5543b99",
       "name": "EWERTT0N",
-      "online": false,
+      "online": true,
       "parties": [
         {
           "code": "UB",
@@ -2080,7 +2080,7 @@
     {
       "uniqueId": "hhbr-a598457ebac5fb407fe7a14c64fdb053",
       "name": "Liipeh",
-      "online": false,
+      "online": true,
       "parties": [
         {
           "code": "PL",
@@ -2642,7 +2642,7 @@
     {
       "uniqueId": "hhbr-4ddbcd2863334b0e96396e82035a6efc",
       "name": "conection39",
-      "online": false,
+      "online": true,
       "parties": [
         {
           "code": "PT",
@@ -2884,7 +2884,7 @@
     {
       "uniqueId": "hhbr-8dfaa5cd6de01b7440ae1d773eda705e",
       "name": "Hiruko88",
-      "online": false,
+      "online": true,
       "parties": [
         {
           "code": "PL",
@@ -3727,7 +3727,7 @@
     {
       "uniqueId": "hhbr-b07c3aa024043cdfe61e01dc66f70b44",
       "name": "DuuhCb",
-      "online": false,
+      "online": true,
       "parties": [
         {
           "code": "NOVO",
