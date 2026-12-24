@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-23T19:03:43.230Z",
+  "generatedAt": "2026-12-24T00:23:15.645Z",
   "refreshPolicy": {
     "habbo": "2 horas",
     "system": "6 horas",
@@ -64,10 +64,10 @@
   ],
   "requestMetrics": {
     "habboRequests": 9,
-    "systemRequests": 98,
-    "systemProfileRequests": 97,
+    "systemRequests": 1,
+    "systemProfileRequests": 0,
     "systemCardRequests": 1,
-    "systemCacheHits": 0,
+    "systemCacheHits": 97,
     "systemFailures": 1
   },
   "totals": {
@@ -657,7 +657,7 @@
     {
       "uniqueId": "hhbr-6d83a5ff6b4527038d48cd117976ac5e",
       "name": "davi.br1",
-      "online": false,
+      "online": true,
       "parties": [
         {
           "code": "NOVO",
@@ -780,7 +780,7 @@
     {
       "uniqueId": "hhbr-4899d2aca4d7d0a39ed8a877e88187ec",
       "name": "FzW",
-      "online": false,
+      "online": true,
       "parties": [
         {
           "code": "NOVO",
@@ -862,7 +862,7 @@
     {
       "uniqueId": "hhbr-cadccb935108064e6958e55d2025ca99",
       "name": "HC",
-      "online": false,
+      "online": true,
       "parties": [
         {
           "code": "PCO",
@@ -1313,7 +1313,7 @@
     {
       "uniqueId": "hhbr-50678ae00725c702d4969612a36b6157",
       "name": "SerGuilherme-",
-      "online": false,
+      "online": true,
       "parties": [
         {
           "code": "PCO",
@@ -2360,7 +2360,7 @@
     {
       "uniqueId": "hhbr-e39bcde1df5462c98b97caf3e8f46c3e",
       "name": "arthur21614",
-      "online": false,
+      "online": true,
       "parties": [
         {
           "code": "PT",
@@ -2885,7 +2885,7 @@
     {
       "uniqueId": "hhbr-8dfaa5cd6de01b7440ae1d773eda705e",
       "name": "Hiruko88",
-      "online": true,
+      "online": false,
       "parties": [
         {
           "code": "PL",
@@ -3533,7 +3533,7 @@
     {
       "uniqueId": "hhbr-9876ac1e95385129cbe926c66e7dbe20",
       "name": "=p..Lucas..q=",
-      "online": false,
+      "online": true,
       "parties": [
         {
           "code": "NOVO",
