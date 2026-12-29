@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-29T03:01:31.657Z",
+  "generatedAt": "2026-12-29T12:38:23.256Z",
   "refreshPolicy": {
     "habbo": "2 horas",
     "system": "6 horas",
@@ -64,20 +64,20 @@
   ],
   "requestMetrics": {
     "habboRequests": 9,
-    "systemRequests": 96,
-    "systemProfileRequests": 95,
+    "systemRequests": 97,
+    "systemProfileRequests": 96,
     "systemCardRequests": 1,
     "systemCacheHits": 0,
     "systemFailures": 1
   },
   "totals": {
-    "electors": 95,
+    "electors": 96,
     "complete": 0,
-    "pending": 78,
-    "unknown": 95,
+    "pending": 79,
+    "unknown": 96,
     "multipleParties": 1,
     "favor": 69,
-    "opposition": 26
+    "opposition": 27
   },
   "rows": [
     {
@@ -102,7 +102,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:01:17.227Z"
+        "checkedAt": "2026-12-29T12:38:08.451Z"
       },
       "audit": {
         "passed": 1,
@@ -143,7 +143,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:01:15.122Z"
+        "checkedAt": "2026-12-29T12:38:06.447Z"
       },
       "audit": {
         "passed": 1,
@@ -165,7 +165,7 @@
     {
       "uniqueId": "hhbr-1737911ba1295d0e99182f61405c680b",
       "name": ":Goldboy.",
-      "online": true,
+      "online": false,
       "parties": [
         {
           "code": "NOVO",
@@ -184,7 +184,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:33.816Z"
+        "checkedAt": "2026-12-29T12:36:21.814Z"
       },
       "audit": {
         "passed": 1,
@@ -225,7 +225,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:01.485Z"
+        "checkedAt": "2026-12-29T12:36:49.400Z"
       },
       "audit": {
         "passed": 1,
@@ -266,7 +266,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:04.342Z"
+        "checkedAt": "2026-12-29T12:35:52.452Z"
       },
       "audit": {
         "passed": 1,
@@ -307,7 +307,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:01:08.706Z"
+        "checkedAt": "2026-12-29T12:37:59.912Z"
       },
       "audit": {
         "passed": 1,
@@ -348,7 +348,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:42.344Z"
+        "checkedAt": "2026-12-29T12:36:30.323Z"
       },
       "audit": {
         "passed": 1,
@@ -389,7 +389,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:32.554Z"
+        "checkedAt": "2026-12-29T12:37:21.166Z"
       },
       "audit": {
         "passed": 1,
@@ -430,7 +430,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:46.686Z"
+        "checkedAt": "2026-12-29T12:36:34.600Z"
       },
       "audit": {
         "passed": 1,
@@ -471,7 +471,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:11.889Z"
+        "checkedAt": "2026-12-29T12:36:59.920Z"
       },
       "audit": {
         "passed": 1,
@@ -512,7 +512,48 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:01:12.962Z"
+        "checkedAt": "2026-12-29T12:38:04.208Z"
+      },
+      "audit": {
+        "passed": 1,
+        "total": 5,
+        "failed": [
+          "habboDeputy",
+          "habboVoterTitle",
+          "systemParty"
+        ],
+        "unknown": [
+          "systemVoterTitle"
+        ],
+        "complete": false,
+        "hasPending": true,
+        "hasUnknown": true,
+        "multipleParties": false
+      }
+    },
+    {
+      "uniqueId": "hhbr-30cf169c7e3691719d63de234721ab6d",
+      "name": "CauanDoLol",
+      "online": false,
+      "parties": [
+        {
+          "code": "UB",
+          "label": "União Brasil",
+          "side": "oposicao",
+          "groupId": "g-hhbr-0432637fe35edb2386d1b43b0680afc7"
+        }
+      ],
+      "habbo": {
+        "deputy": false,
+        "voterTitle": false
+      },
+      "system": {
+        "status": "ok",
+        "partyCodes": [],
+        "party": false,
+        "voterTitle": null,
+        "voterTitleStatus": "error",
+        "checkedAt": "2026-12-29T12:37:53.468Z"
       },
       "audit": {
         "passed": 1,
@@ -553,7 +594,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:41.116Z"
+        "checkedAt": "2026-12-29T12:37:29.786Z"
       },
       "audit": {
         "passed": 1,
@@ -594,7 +635,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:51.007Z"
+        "checkedAt": "2026-12-29T12:36:38.732Z"
       },
       "audit": {
         "passed": 1,
@@ -616,7 +657,7 @@
     {
       "uniqueId": "hhbr-6d83a5ff6b4527038d48cd117976ac5e",
       "name": "davi.br1",
-      "online": true,
+      "online": false,
       "parties": [
         {
           "code": "NOVO",
@@ -635,7 +676,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:05.679Z"
+        "checkedAt": "2026-12-29T12:36:53.583Z"
       },
       "audit": {
         "passed": 1,
@@ -676,7 +717,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:03.648Z"
+        "checkedAt": "2026-12-29T12:36:51.504Z"
       },
       "audit": {
         "passed": 1,
@@ -717,7 +758,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:10.784Z"
+        "checkedAt": "2026-12-29T12:35:58.715Z"
       },
       "audit": {
         "passed": 1,
@@ -758,7 +799,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:40.398Z"
+        "checkedAt": "2026-12-29T12:36:28.231Z"
       },
       "audit": {
         "passed": 1,
@@ -799,7 +840,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:24.409Z"
+        "checkedAt": "2026-12-29T12:37:12.786Z"
       },
       "audit": {
         "passed": 1,
@@ -840,7 +881,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:02.113Z"
+        "checkedAt": "2026-12-29T12:35:50.482Z"
       },
       "audit": {
         "passed": 1,
@@ -881,7 +922,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:01:04.541Z"
+        "checkedAt": "2026-12-29T12:37:55.460Z"
       },
       "audit": {
         "passed": 1,
@@ -922,7 +963,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:59.490Z"
+        "checkedAt": "2026-12-29T12:36:47.169Z"
       },
       "audit": {
         "passed": 1,
@@ -963,7 +1004,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:38.203Z"
+        "checkedAt": "2026-12-29T12:36:26.155Z"
       },
       "audit": {
         "passed": 1,
@@ -1004,7 +1045,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:16.803Z"
+        "checkedAt": "2026-12-29T12:36:05.147Z"
       },
       "audit": {
         "passed": 1,
@@ -1045,7 +1086,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:18.142Z"
+        "checkedAt": "2026-12-29T12:37:06.302Z"
       },
       "audit": {
         "passed": 1,
@@ -1086,7 +1127,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:15.996Z"
+        "checkedAt": "2026-12-29T12:37:04.244Z"
       },
       "audit": {
         "passed": 1,
@@ -1127,7 +1168,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:20.410Z"
+        "checkedAt": "2026-12-29T12:37:08.513Z"
       },
       "audit": {
         "passed": 1,
@@ -1168,7 +1209,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:01:02.450Z"
+        "checkedAt": "2026-12-29T12:37:51.293Z"
       },
       "audit": {
         "passed": 1,
@@ -1209,7 +1250,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:08.543Z"
+        "checkedAt": "2026-12-29T12:35:56.523Z"
       },
       "audit": {
         "passed": 1,
@@ -1250,7 +1291,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:14.849Z"
+        "checkedAt": "2026-12-29T12:36:02.885Z"
       },
       "audit": {
         "passed": 1,
@@ -1291,7 +1332,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:12.819Z"
+        "checkedAt": "2026-12-29T12:36:00.800Z"
       },
       "audit": {
         "passed": 1,
@@ -1332,7 +1373,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:36.086Z"
+        "checkedAt": "2026-12-29T12:36:24.044Z"
       },
       "audit": {
         "passed": 1,
@@ -1373,7 +1414,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:25.186Z"
+        "checkedAt": "2026-12-29T12:36:13.596Z"
       },
       "audit": {
         "passed": 1,
@@ -1414,7 +1455,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:20.917Z"
+        "checkedAt": "2026-12-29T12:36:09.418Z"
       },
       "audit": {
         "passed": 1,
@@ -1455,7 +1496,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:29.492Z"
+        "checkedAt": "2026-12-29T12:36:17.632Z"
       },
       "audit": {
         "passed": 1,
@@ -1496,7 +1537,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:30.433Z"
+        "checkedAt": "2026-12-29T12:37:19.107Z"
       },
       "audit": {
         "passed": 1,
@@ -1537,7 +1578,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:01:21.466Z"
+        "checkedAt": "2026-12-29T12:38:12.668Z"
       },
       "audit": {
         "passed": 1,
@@ -1578,7 +1619,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:06.566Z"
+        "checkedAt": "2026-12-29T12:35:54.546Z"
       },
       "audit": {
         "passed": 1,
@@ -1600,7 +1641,7 @@
     {
       "uniqueId": "hhbr-823b4ab658f4b231d0c0083bec6a7d0b",
       "name": ":.RICAM.:",
-      "online": true,
+      "online": false,
       "parties": [
         {
           "code": "PL",
@@ -1619,7 +1660,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:01:27.456Z"
+        "checkedAt": "2026-12-29T12:38:19.055Z"
       },
       "audit": {
         "passed": 2,
@@ -1659,7 +1700,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:26.378Z"
+        "checkedAt": "2026-12-29T12:37:14.859Z"
       },
       "audit": {
         "passed": 2,
@@ -1699,7 +1740,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:13.882Z"
+        "checkedAt": "2026-12-29T12:37:02.173Z"
       },
       "audit": {
         "passed": 2,
@@ -1739,7 +1780,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:47.666Z"
+        "checkedAt": "2026-12-29T12:37:36.442Z"
       },
       "audit": {
         "passed": 2,
@@ -1779,7 +1820,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:52.185Z"
+        "checkedAt": "2026-12-29T12:37:40.619Z"
       },
       "audit": {
         "passed": 2,
@@ -1819,7 +1860,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:58:38.961Z"
+        "checkedAt": "2026-12-29T12:35:26.637Z"
       },
       "audit": {
         "passed": 2,
@@ -1859,7 +1900,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:58.315Z"
+        "checkedAt": "2026-12-29T12:37:47.164Z"
       },
       "audit": {
         "passed": 2,
@@ -1899,7 +1940,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:48.821Z"
+        "checkedAt": "2026-12-29T12:36:36.690Z"
       },
       "audit": {
         "passed": 2,
@@ -1939,7 +1980,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:36.853Z"
+        "checkedAt": "2026-12-29T12:37:25.261Z"
       },
       "audit": {
         "passed": 2,
@@ -1979,7 +2020,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:01:29.665Z"
+        "checkedAt": "2026-12-29T12:38:21.274Z"
       },
       "audit": {
         "passed": 2,
@@ -2000,7 +2041,7 @@
     {
       "uniqueId": "hhbr-a598457ebac5fb407fe7a14c64fdb053",
       "name": "Liipeh",
-      "online": true,
+      "online": false,
       "parties": [
         {
           "code": "PL",
@@ -2019,7 +2060,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:01:25.505Z"
+        "checkedAt": "2026-12-29T12:38:17.043Z"
       },
       "audit": {
         "passed": 2,
@@ -2059,7 +2100,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:56.168Z"
+        "checkedAt": "2026-12-29T12:37:44.919Z"
       },
       "audit": {
         "passed": 2,
@@ -2099,7 +2140,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:45.381Z"
+        "checkedAt": "2026-12-29T12:37:34.295Z"
       },
       "audit": {
         "passed": 2,
@@ -2139,7 +2180,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:31.557Z"
+        "checkedAt": "2026-12-29T12:36:19.666Z"
       },
       "audit": {
         "passed": 2,
@@ -2179,7 +2220,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:34.743Z"
+        "checkedAt": "2026-12-29T12:37:23.295Z"
       },
       "audit": {
         "passed": 2,
@@ -2219,7 +2260,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:43.366Z"
+        "checkedAt": "2026-12-29T12:37:32.032Z"
       },
       "audit": {
         "passed": 2,
@@ -2259,7 +2300,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:58:13.208Z"
+        "checkedAt": "2026-12-29T12:35:00.993Z"
       },
       "audit": {
         "passed": 3,
@@ -2300,7 +2341,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:58:26.059Z"
+        "checkedAt": "2026-12-29T12:35:13.853Z"
       },
       "audit": {
         "passed": 3,
@@ -2339,7 +2380,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:01:10.946Z"
+        "checkedAt": "2026-12-29T12:38:02.042Z"
       },
       "audit": {
         "passed": 3,
@@ -2380,7 +2421,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:01:06.641Z"
+        "checkedAt": "2026-12-29T12:37:57.665Z"
       },
       "audit": {
         "passed": 3,
@@ -2400,7 +2441,7 @@
     {
       "uniqueId": "hhbr-8b38814c51ce5ce2f35dbe7c642fdf91",
       "name": "Benjamin32120",
-      "online": true,
+      "online": false,
       "parties": [
         {
           "code": "NOVO",
@@ -2421,7 +2462,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:09.910Z"
+        "checkedAt": "2026-12-29T12:36:57.866Z"
       },
       "audit": {
         "passed": 3,
@@ -2462,7 +2503,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:57.346Z"
+        "checkedAt": "2026-12-29T12:36:44.934Z"
       },
       "audit": {
         "passed": 3,
@@ -2503,7 +2544,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:58:34.712Z"
+        "checkedAt": "2026-12-29T12:35:22.401Z"
       },
       "audit": {
         "passed": 3,
@@ -2542,7 +2583,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:07.673Z"
+        "checkedAt": "2026-12-29T12:36:55.794Z"
       },
       "audit": {
         "passed": 3,
@@ -2583,7 +2624,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:58:30.176Z"
+        "checkedAt": "2026-12-29T12:35:18.075Z"
       },
       "audit": {
         "passed": 3,
@@ -2622,7 +2663,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:01:23.496Z"
+        "checkedAt": "2026-12-29T12:38:14.922Z"
       },
       "audit": {
         "passed": 3,
@@ -2661,7 +2702,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:58:10.951Z"
+        "checkedAt": "2026-12-29T12:34:58.425Z"
       },
       "audit": {
         "passed": 3,
@@ -2702,7 +2743,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:55.100Z"
+        "checkedAt": "2026-12-29T12:36:42.736Z"
       },
       "audit": {
         "passed": 3,
@@ -2743,7 +2784,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:22.455Z"
+        "checkedAt": "2026-12-29T12:37:10.493Z"
       },
       "audit": {
         "passed": 3,
@@ -2784,7 +2825,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:58:57.905Z"
+        "checkedAt": "2026-12-29T12:35:46.396Z"
       },
       "audit": {
         "passed": 3,
@@ -2825,7 +2866,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:01:19.193Z"
+        "checkedAt": "2026-12-29T12:38:10.719Z"
       },
       "audit": {
         "passed": 3,
@@ -2866,7 +2907,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:58:47.406Z"
+        "checkedAt": "2026-12-29T12:35:35.369Z"
       },
       "audit": {
         "passed": 3,
@@ -2907,7 +2948,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:53.000Z"
+        "checkedAt": "2026-12-29T12:36:40.717Z"
       },
       "audit": {
         "passed": 3,
@@ -2948,7 +2989,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:27.391Z"
+        "checkedAt": "2026-12-29T12:36:15.605Z"
       },
       "audit": {
         "passed": 3,
@@ -2989,7 +3030,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:54.181Z"
+        "checkedAt": "2026-12-29T12:37:42.731Z"
       },
       "audit": {
         "passed": 3,
@@ -3028,7 +3069,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:38.989Z"
+        "checkedAt": "2026-12-29T12:37:27.644Z"
       },
       "audit": {
         "passed": 3,
@@ -3069,7 +3110,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:18.812Z"
+        "checkedAt": "2026-12-29T12:36:07.279Z"
       },
       "audit": {
         "passed": 3,
@@ -3110,7 +3151,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:58:17.723Z"
+        "checkedAt": "2026-12-29T12:35:05.484Z"
       },
       "audit": {
         "passed": 3,
@@ -3151,7 +3192,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:01:00.372Z"
+        "checkedAt": "2026-12-29T12:37:49.244Z"
       },
       "audit": {
         "passed": 3,
@@ -3192,7 +3233,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:22.998Z"
+        "checkedAt": "2026-12-29T12:36:11.556Z"
       },
       "audit": {
         "passed": 3,
@@ -3231,7 +3272,7 @@
         "party": false,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:50.037Z"
+        "checkedAt": "2026-12-29T12:37:38.495Z"
       },
       "audit": {
         "passed": 3,
@@ -3278,7 +3319,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:58:32.448Z"
+        "checkedAt": "2026-12-29T12:35:20.385Z"
       },
       "audit": {
         "passed": 4,
@@ -3317,7 +3358,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:58:21.710Z"
+        "checkedAt": "2026-12-29T12:35:09.443Z"
       },
       "audit": {
         "passed": 4,
@@ -3356,7 +3397,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:58:41.217Z"
+        "checkedAt": "2026-12-29T12:35:28.828Z"
       },
       "audit": {
         "passed": 4,
@@ -3395,7 +3436,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:58:43.188Z"
+        "checkedAt": "2026-12-29T12:35:30.840Z"
       },
       "audit": {
         "passed": 4,
@@ -3434,7 +3475,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:58:51.337Z"
+        "checkedAt": "2026-12-29T12:35:39.719Z"
       },
       "audit": {
         "passed": 4,
@@ -3473,7 +3514,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:59:44.659Z"
+        "checkedAt": "2026-12-29T12:36:32.437Z"
       },
       "audit": {
         "passed": 4,
@@ -3512,7 +3553,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:58:19.708Z"
+        "checkedAt": "2026-12-29T12:35:07.464Z"
       },
       "audit": {
         "passed": 4,
@@ -3551,7 +3592,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:58:15.197Z"
+        "checkedAt": "2026-12-29T12:35:03.292Z"
       },
       "audit": {
         "passed": 4,
@@ -3590,7 +3631,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:58:49.374Z"
+        "checkedAt": "2026-12-29T12:35:37.537Z"
       },
       "audit": {
         "passed": 4,
@@ -3629,7 +3670,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:58:59.947Z"
+        "checkedAt": "2026-12-29T12:35:48.472Z"
       },
       "audit": {
         "passed": 4,
@@ -3668,7 +3709,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T03:00:28.490Z"
+        "checkedAt": "2026-12-29T12:37:17.090Z"
       },
       "audit": {
         "passed": 4,
@@ -3707,7 +3748,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:58:36.857Z"
+        "checkedAt": "2026-12-29T12:35:24.408Z"
       },
       "audit": {
         "passed": 4,
@@ -3746,7 +3787,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:58:28.117Z"
+        "checkedAt": "2026-12-29T12:35:16.076Z"
       },
       "audit": {
         "passed": 4,
@@ -3785,7 +3826,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:58:55.735Z"
+        "checkedAt": "2026-12-29T12:35:44.109Z"
       },
       "audit": {
         "passed": 4,
@@ -3824,7 +3865,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:58:45.270Z"
+        "checkedAt": "2026-12-29T12:35:33.097Z"
       },
       "audit": {
         "passed": 4,
@@ -3863,7 +3904,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:58:53.545Z"
+        "checkedAt": "2026-12-29T12:35:41.942Z"
       },
       "audit": {
         "passed": 4,
@@ -3902,7 +3943,7 @@
         "party": true,
         "voterTitle": null,
         "voterTitleStatus": "error",
-        "checkedAt": "2026-12-29T02:58:23.884Z"
+        "checkedAt": "2026-12-29T12:35:11.718Z"
       },
       "audit": {
         "passed": 4,
