@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-31T17:58:07.928Z",
+  "generatedAt": "2026-12-31T23:37:51.552Z",
   "refreshPolicy": {
     "habbo": "2 horas",
     "system": "6 horas",
@@ -64,11 +64,11 @@
   ],
   "requestMetrics": {
     "habboRequests": 9,
-    "systemRequests": 97,
-    "systemProfileRequests": 96,
+    "systemRequests": 1,
+    "systemProfileRequests": 0,
     "systemCardRequests": 1,
-    "systemCacheHits": 0,
-    "systemFailures": 2
+    "systemCacheHits": 96,
+    "systemFailures": 1
   },
   "totals": {
     "electors": 96,
@@ -206,7 +206,7 @@
     {
       "uniqueId": "hhbr-dde76c1168514f52ceb7929ef9f94cb0",
       "name": ".:.Fernand.:.",
-      "online": true,
+      "online": false,
       "parties": [
         {
           "code": "NOVO",
@@ -534,7 +534,7 @@
     {
       "uniqueId": "hhbr-30cf169c7e3691719d63de234721ab6d",
       "name": "CauanDoLol",
-      "online": true,
+      "online": false,
       "parties": [
         {
           "code": "UB",
@@ -2402,7 +2402,7 @@
     {
       "uniqueId": "hhbr-8b38814c51ce5ce2f35dbe7c642fdf91",
       "name": "Benjamin32120",
-      "online": false,
+      "online": true,
       "parties": [
         {
           "code": "NOVO",
